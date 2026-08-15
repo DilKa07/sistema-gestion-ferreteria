@@ -1,0 +1,17 @@
+# Configuración sensible
+config/
+
+# Base de datos
+*.sql
+
+# Archivos cargados por usuarios
+files/
+
+# Logs y temporales
+*.log
+tmp/
+temp/
+
+# Configuración de editores
+.vscode/
+.idea/
